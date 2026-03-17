@@ -22,14 +22,14 @@ export function DesktopWallpaper({ wallpaper }: DesktopWallpaperProps) {
     }
   }, [wallpaper]);
 
-  if (!wallpaper) {
-    return null;
-  }
-
   return (
-    <div className="desktop-wallpaper" data-desktop-wallpaper data-kind={wallpaper.kind}>
+    <div
+      className="desktop-wallpaper"
+      data-desktop-wallpaper
+      data-kind={wallpaper?.kind ?? 'shell'}
+    >
       <div className="desktop-wallpaper__atmosphere" aria-hidden="true" />
-      {wallpaper.kind === 'image' ? (
+      {wallpaper?.kind === 'image' ? (
         <img
           data-desktop-wallpaper-image
           className="desktop-wallpaper__media"
@@ -37,7 +37,8 @@ export function DesktopWallpaper({ wallpaper }: DesktopWallpaperProps) {
           alt=""
           draggable={false}
         />
-      ) : (
+      ) : null}
+      {wallpaper?.kind === 'video' ? (
         <video
           ref={videoRef}
           data-desktop-wallpaper-video
@@ -50,13 +51,13 @@ export function DesktopWallpaper({ wallpaper }: DesktopWallpaperProps) {
           preload="auto"
           disablePictureInPicture
         />
-      )}
+      ) : null}
       <div className="desktop-wallpaper__grid" aria-hidden="true" />
       <div className="desktop-wallpaper__horizon" aria-hidden="true" />
       <div className="desktop-wallpaper__overlay" aria-hidden="true" />
       <div className="desktop-wallpaper__brandmark" aria-hidden="true">
         <span>Aionios</span>
-        <small>Editorial Control Room</small>
+        <small>Adaptive Desktop</small>
       </div>
     </div>
   );

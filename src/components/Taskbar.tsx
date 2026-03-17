@@ -55,45 +55,51 @@ export function Taskbar({
 }: TaskbarProps) {
   return (
     <footer className="taskbar">
-      <button
-        type="button"
-        className="taskbar__start"
-        data-taskbar-start
-        aria-label="Create new"
-        onClick={() => {
-          onStartClick();
-        }}
-      >
-        <img className="taskbar__start-icon" src="/icons/icon-white-48x48.png" alt="" />
-        <span className="taskbar__start-copy">
-          <strong>Aionios</strong>
-          <small>Control Room</small>
-        </span>
-      </button>
-      <div className="taskbar__windows">
-        {windows.map((windowItem) => (
-          <button
-            key={windowItem.windowId}
-            className={`taskbar__window ${
-              windowItem.windowId === focusedWindowId ? 'taskbar__window--active' : ''
-            }`}
-            data-window-id={windowItem.windowId}
-            data-app-id={windowItem.appId}
-            onClick={() => onWindowClick(windowItem.windowId)}
-          >
-            <span className="taskbar__window-icon" aria-hidden="true">
-              {getWindowIcon(windowItem)}
-            </span>
-            <span className="taskbar__window-copy">
-              <span className="taskbar__window-title">{windowItem.title}</span>
-              <span className="taskbar__status" data-taskbar-status>
-                {windowItem.status}
-              </span>
-            </span>
-          </button>
-        ))}
+      <div className="taskbar__group taskbar__group--start">
+        <button
+          type="button"
+          className="taskbar__start"
+          data-taskbar-start
+          aria-label="Create new"
+          onClick={() => {
+            onStartClick();
+          }}
+        >
+          <img className="taskbar__start-icon" src="/icons/icon-white-48x48.png" alt="" />
+          <span className="taskbar__start-copy">
+            <strong>Aionios</strong>
+            <small>Create window</small>
+          </span>
+        </button>
       </div>
-      <TaskbarClock />
+      <div className="taskbar__group taskbar__group--windows">
+        <div className="taskbar__windows">
+          {windows.map((windowItem) => (
+            <button
+              key={windowItem.windowId}
+              className={`taskbar__window ${
+                windowItem.windowId === focusedWindowId ? 'taskbar__window--active' : ''
+              }`}
+              data-window-id={windowItem.windowId}
+              data-app-id={windowItem.appId}
+              onClick={() => onWindowClick(windowItem.windowId)}
+            >
+              <span className="taskbar__window-icon" aria-hidden="true">
+                {getWindowIcon(windowItem)}
+              </span>
+              <span className="taskbar__window-copy">
+                <span className="taskbar__window-title">{windowItem.title}</span>
+                <span className="taskbar__status" data-taskbar-status>
+                  {windowItem.status}
+                </span>
+              </span>
+            </button>
+          ))}
+        </div>
+      </div>
+      <div className="taskbar__group taskbar__group--clock">
+        <TaskbarClock />
+      </div>
     </footer>
   );
 }

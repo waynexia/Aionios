@@ -20,14 +20,14 @@ interface IconDragSession {
   moved: boolean;
 }
 
-const ICON_INITIAL_X = 8;
-const ICON_INITIAL_Y = 8;
-const ICON_HORIZONTAL_SPACING = 124;
-const ICON_VERTICAL_SPACING = 94;
+const ICON_INITIAL_X = 12;
+const ICON_INITIAL_Y = 12;
+const ICON_HORIZONTAL_SPACING = 118;
+const ICON_VERTICAL_SPACING = 104;
 const DRAG_THRESHOLD_PX = 3;
 const SUPPRESS_CLICK_MS = 250;
-const ESTIMATED_TASKBAR_HEIGHT_PX = 54;
-const ESTIMATED_WORKSPACE_INSET_PX = 32;
+const ESTIMATED_TASKBAR_HEIGHT_PX = 90;
+const ESTIMATED_WORKSPACE_INSET_PX = 48;
 
 function clamp(value: number, min: number, max: number) {
   if (value < min) {
