@@ -1247,8 +1247,7 @@ select {
 }
 
 .taskbar__start:hover,
-.taskbar__window:hover,
-.taskbar__clock:hover {
+.taskbar__window:hover {
   background: rgba(255, 255, 255, 0.05);
 }
 
@@ -1414,7 +1413,7 @@ select {
 .taskbar__clock {
   display: grid;
   justify-items: end;
-  gap: 0;
+  gap: 2px;
   padding: 6px 8px;
   border-radius: 10px;
   font-variant-numeric: tabular-nums;
@@ -1428,15 +1427,11 @@ select {
 }
 
 .taskbar__clock-date {
-  display: none;
+  display: block;
   font-size: 9px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--shell-muted);
-}
-
-.taskbar__clock:hover .taskbar__clock-date {
-  display: block;
 }
 
 .mobile-status-bar {
@@ -2196,9 +2191,6 @@ select {
     display: none;
   }
 
-  .taskbar__clock-date {
-    display: none;
-  }
 }
 
 @media (max-width: 768px) {
