@@ -111,7 +111,10 @@ async function startServer() {
       const htmlPath = path.resolve(process.cwd(), 'index.html');
       const template = await fs.readFile(htmlPath, 'utf8');
       const transformed = await vite.transformIndexHtml(req.originalUrl, template);
-      res.status(200).set({ 'Content-Type': 'text/html' }).end(transformed);
+      const responseHtml = disableHmr
+        ? transformed.replace(/\s*<script type="module" src="\/@vite\/client"><\/script>/, '')
+        : transformed;
+      res.status(200).set({ 'Content-Type': 'text/html' }).end(responseHtml);
     } catch (error) {
       vite.ssrFixStacktrace(error as Error);
       next(error);

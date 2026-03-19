@@ -27,7 +27,12 @@ function isCacheableRequest(request) {
     return false;
   }
 
-  if (url.pathname.startsWith('/api/') || url.pathname.startsWith('/ws/')) {
+  if (
+    url.pathname.startsWith('/api/') ||
+    url.pathname.startsWith('/ws/') ||
+    url.pathname.startsWith('/@') ||
+    url.pathname.startsWith('/src/')
+  ) {
     return false;
   }
 
