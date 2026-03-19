@@ -357,14 +357,8 @@ select {
   color: var(--shell-text);
   cursor: pointer;
   transition:
-    transform 180ms ease,
     color 180ms ease;
   touch-action: none;
-}
-
-.desktop-icon:hover,
-.desktop-icon--selected {
-  transform: translateY(-2px);
 }
 
 .desktop-icon--mobile {
@@ -485,7 +479,6 @@ select {
   color: var(--shell-text);
   cursor: pointer;
   transition:
-    transform 160ms ease,
     border-color 160ms ease,
     box-shadow 160ms ease,
     background 160ms ease;
@@ -493,7 +486,6 @@ select {
 
 .icon-tile:hover,
 .icon-tile--selected {
-  transform: translateY(-2px);
   border-color: var(--shell-border-strong);
   background:
     radial-gradient(circle at top, rgba(168, 192, 172, 0.14), transparent 42%),
