@@ -290,7 +290,7 @@ export default function WindowApp({ host, windowState }: WindowProps) {
           overflow: 'auto',
           minHeight: 0,
           padding: isCompactLayout ? 12 : 14,
-          borderRadius: 28,
+          borderRadius: 'var(--shell-radius-container, 18px)',
           border: '1px solid var(--shell-border, rgba(168,192,172,0.24))',
           background:
             'linear-gradient(180deg, rgba(18,16,15,0.9), rgba(9,12,20,0.92))',
@@ -348,7 +348,7 @@ export default function WindowApp({ host, windowState }: WindowProps) {
           display: 'grid',
           gap: 8,
           padding: isCompactLayout ? '10px 12px' : '12px 14px',
-          borderRadius: 24,
+          borderRadius: 'var(--shell-radius-container, 18px)',
           border: '1px solid var(--shell-border, rgba(168,192,172,0.24))',
           background: 'rgba(10,13,22,0.82)'
         }}

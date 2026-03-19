@@ -428,7 +428,7 @@ export default function WindowApp({ host, windowState }: WindowProps) {
           style={{
             overflow: 'auto',
             padding: isCompactLayout ? 12 : 14,
-            borderRadius: 28,
+            borderRadius: 'var(--shell-radius-container, 18px)',
             border: '1px solid var(--shell-border, rgba(168,192,172,0.24))',
             background:
               'linear-gradient(180deg, rgba(18,16,15,0.9), rgba(9,12,20,0.92))',
@@ -519,7 +519,7 @@ export default function WindowApp({ host, windowState }: WindowProps) {
             gap: isCompactLayout ? 10 : 12,
             minHeight: 0,
             padding: isCompactLayout ? 12 : 16,
-            borderRadius: 28,
+            borderRadius: 'var(--shell-radius-container, 18px)',
             border: '1px solid var(--shell-border, rgba(168,192,172,0.24))',
             background:
               'linear-gradient(180deg, rgba(10,12,20,0.96), rgba(18,16,20,0.94))',
@@ -549,7 +549,7 @@ export default function WindowApp({ host, windowState }: WindowProps) {
               disabled={saving}
               onChange={(event) => setDraftPath(event.target.value)}
               style={{
-                borderRadius: 18,
+                borderRadius: 'var(--shell-radius-container, 18px)',
                 border: '1px solid var(--shell-border, rgba(168,192,172,0.24))',
                 background: 'rgba(17,20,31,0.86)',
                 color: 'var(--shell-text-strong, #f1f7f2)',
@@ -580,7 +580,7 @@ export default function WindowApp({ host, windowState }: WindowProps) {
                 width: '100%',
                 height: '100%',
                 minHeight: 0,
-                borderRadius: 24,
+                borderRadius: 'var(--shell-radius-container, 18px)',
                 border: '1px solid var(--shell-border, rgba(168,192,172,0.24))',
                 background: 'rgba(11,14,24,0.92)',
                 color: 'var(--shell-text-strong, #f1f7f2)',
@@ -601,7 +601,7 @@ export default function WindowApp({ host, windowState }: WindowProps) {
           display: 'grid',
           gap: 8,
           padding: isCompactLayout ? '10px 12px' : '12px 14px',
-          borderRadius: 24,
+          borderRadius: 'var(--shell-radius-container, 18px)',
           border: '1px solid var(--shell-border, rgba(168,192,172,0.24))',
           background: 'rgba(10,13,22,0.82)'
         }}

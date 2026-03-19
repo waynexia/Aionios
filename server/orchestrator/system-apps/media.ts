@@ -259,7 +259,7 @@ export default function WindowApp({ host, windowState }: WindowProps) {
           display: 'grid',
           gap: 6,
           padding: isShortLayout ? '12px 14px' : isCompactLayout ? '14px 16px' : '16px 18px',
-          borderRadius: 24,
+          borderRadius: 'var(--shell-radius-container, 18px)',
           border: '1px solid var(--shell-border, rgba(168,192,172,0.24))',
           background:
             'linear-gradient(145deg, rgba(26,22,18,0.92), rgba(15,18,29,0.94))',
@@ -293,7 +293,7 @@ export default function WindowApp({ host, windowState }: WindowProps) {
           onChange={(event) => setSourceInput(event.target.value)}
           placeholder="e.g. /photos/cat.jpg or https://example.com/song.mp3"
           style={{
-            borderRadius: 18,
+            borderRadius: 'var(--shell-radius-container, 18px)',
             border: '1px solid var(--shell-border, rgba(168,192,172,0.24))',
             background: 'rgba(17,20,31,0.86)',
             color: 'var(--shell-text-strong, #f1f7f2)',
@@ -395,7 +395,7 @@ export default function WindowApp({ host, windowState }: WindowProps) {
         data-media-player
         style={{
           minHeight: 0,
-          borderRadius: 30,
+          borderRadius: 'var(--shell-radius-container, 18px)',
           border: '1px solid var(--shell-border, rgba(168,192,172,0.24))',
           background:
             'radial-gradient(circle at top, rgba(168,192,172,0.08), transparent 34%), linear-gradient(180deg, rgba(8,14,12,0.94), rgba(10,15,13,0.96))',
@@ -414,7 +414,7 @@ export default function WindowApp({ host, windowState }: WindowProps) {
             style={{
               maxWidth: '100%',
               maxHeight: '100%',
-              borderRadius: 22,
+              borderRadius: 'var(--shell-radius-container, 18px)',
               boxShadow: '0 26px 70px rgba(0,0,0,0.34)'
             }}
           />
@@ -430,7 +430,7 @@ export default function WindowApp({ host, windowState }: WindowProps) {
               width: '100%',
               minWidth: 0,
               maxHeight: '100%',
-              borderRadius: 22,
+              borderRadius: 'var(--shell-radius-container, 18px)',
               boxShadow: '0 26px 70px rgba(0,0,0,0.34)'
             }}
           />

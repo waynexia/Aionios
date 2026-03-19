@@ -281,7 +281,7 @@ export default function WindowApp({ host, windowState }: WindowProps) {
           display: 'grid',
           gap: 6,
           padding: isCompactLayout ? '14px 16px' : '16px 18px',
-          borderRadius: 24,
+          borderRadius: 'var(--shell-radius-container, 18px)',
           border: '1px solid var(--shell-border, rgba(168,192,172,0.24))',
           background:
             'linear-gradient(145deg, rgba(26,22,18,0.92), rgba(15,18,29,0.94))',
@@ -370,7 +370,7 @@ export default function WindowApp({ host, windowState }: WindowProps) {
             width: '100%',
             minHeight: 0,
             resize: 'none',
-            borderRadius: 24,
+            borderRadius: 'var(--shell-radius-container, 18px)',
             border: '1px solid var(--shell-border, rgba(168,192,172,0.24))',
             background: 'linear-gradient(180deg, rgba(14,16,25,0.96), rgba(9,12,20,0.92))',
             color: 'var(--shell-text-strong, #f1f7f2)',
@@ -444,7 +444,7 @@ export default function WindowApp({ host, windowState }: WindowProps) {
           style={{
             minHeight: 0,
             overflow: 'auto',
-            borderRadius: 24,
+            borderRadius: 'var(--shell-radius-container, 18px)',
             border: '1px solid var(--shell-border, rgba(168,192,172,0.24))',
             background: 'linear-gradient(180deg, rgba(10,12,20,0.98), rgba(18,16,20,0.94))',
             padding: isCompactLayout ? 12 : 14,
