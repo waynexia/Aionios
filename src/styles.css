@@ -403,7 +403,7 @@ select {
   background:
     radial-gradient(circle at top, rgb(var(--shell-accent-rgb) / 0.2), transparent 55%),
     linear-gradient(180deg, rgba(25, 38, 31, 0.96), rgba(12, 18, 16, 0.96));
-  font-size: 1.7rem;
+  font-size: 1.85rem;
   line-height: 1;
   transition:
     border-color 180ms ease,
