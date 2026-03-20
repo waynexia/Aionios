@@ -169,8 +169,8 @@ export async function pressKey(ctx, key) {
 export async function getTaskbarStatus(ctx, windowId) {
   return ctx.evaluate(
     `document.querySelector(${JSON.stringify(
-      `.taskbar__window[data-window-id="${windowId}"] .taskbar__status`
-    )})?.textContent?.trim() ?? ''`
+      `.window-frame[data-window-id="${windowId}"] [data-window-status]`
+    )})?.getAttribute('data-window-status') ?? ''`
   );
 }
 

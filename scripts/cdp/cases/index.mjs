@@ -16,12 +16,14 @@ import persistedApp from './persisted-app.mjs';
 import preference from './preference.mjs';
 import recycleBin from './recycle-bin.mjs';
 import taskbarClock from './taskbar-clock.mjs';
+import taskbarTooltips from './taskbar-tooltips.mjs';
 import terminal from './terminal.mjs';
 
 export const cases = [
   desktopShell,
   brandingIcons,
   taskbarClock,
+  taskbarTooltips,
   quickCreate,
   pwaShell,
   contextMenu,
